@@ -21,7 +21,7 @@ This app allows you to set a custom Discord Rich Presence easily without any con
 
 Here’s what the app looks like:
 
-![Discord Presence App Example](https://i.imgur.com/ttgZQks.png)
+![Discord Presence App Example](screenshot.png)
 
 ---
 
